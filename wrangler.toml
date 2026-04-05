@@ -1,0 +1,11 @@
+name = "cesr-portfolio"
+main = "src/index.js"
+compatibility_date = "2024-09-01"
+
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cesr-portfolio"
+database_id = "93f7fa21-f66c-429f-bd3f-c9727410246f"
